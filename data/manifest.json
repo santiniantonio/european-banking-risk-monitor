@@ -1,0 +1,96 @@
+{
+  "edition": 1,
+  "projections": {
+    "TE1": {
+      "columns": [
+        "institution",
+        "domicile",
+        "cet1_pct"
+      ],
+      "rows": 119,
+      "exercise": "2025 EU-wide Transparency Exercise",
+      "vintage": "2025-12-04",
+      "period": "202506",
+      "basis": "transitional",
+      "sha256": "53c3cd8c4e0375ca477c666b9b819d31658ddd6b6e18113a538975f5efc19ac6"
+    },
+    "TE6": {
+      "columns": [
+        "institution",
+        "npl_pct"
+      ],
+      "rows": 107,
+      "exercise": "2025 EU-wide Transparency Exercise",
+      "vintage": "2025-12-04",
+      "period": "202506",
+      "basis": "accounting loans",
+      "sha256": "15a95f725656e7dede5bca676a532fef36fd18583f738638a19225f801b83273"
+    },
+    "PEER1": {
+      "columns": [
+        "institution",
+        "reference",
+        "eligible_count",
+        "median_pct",
+        "signed_bp"
+      ],
+      "rows": 354,
+      "exercise": "2025 EU-wide Transparency Exercise",
+      "vintage": "2025-12-04",
+      "period": "202506",
+      "basis": "transitional",
+      "sha256": "2e95cf2ad658c88d082411b890b65bfb146034d0ef388c9245e806e783443287"
+    },
+    "PEER6": {
+      "columns": [
+        "institution",
+        "reference",
+        "eligible_count",
+        "median_pct",
+        "signed_bp"
+      ],
+      "rows": 318,
+      "exercise": "2025 EU-wide Transparency Exercise",
+      "vintage": "2025-12-04",
+      "period": "202506",
+      "basis": "accounting loans",
+      "sha256": "d7175d51f8a546afe7bd7a60ca3e8d5ad5060562b6f1353130ff14e74730c714"
+    },
+    "PATH": {
+      "columns": [
+        "participant",
+        "domicile",
+        "period",
+        "scenario",
+        "cet1_pct"
+      ],
+      "rows": 512,
+      "exercise": "2025 EU-wide stress test",
+      "vintage": "2025-08-01",
+      "period": "202412-202712",
+      "basis": "transitional",
+      "sha256": "3870f05926d6c21772585d31f236142bfb62a3f433b86d93f9e89ba74094e7bc"
+    },
+    "DROP": {
+      "columns": [
+        "participant",
+        "depletion_bp",
+        "gap_bp",
+        "capital_bp",
+        "trea_bp"
+      ],
+      "rows": 64,
+      "exercise": "2025 EU-wide stress test",
+      "vintage": "2025-08-01",
+      "period": "202412-202712",
+      "basis": "transitional",
+      "sha256": "8814649691e0547d7127ef139a0de33e42fc69690203b94cf5fa2d2bcd953849"
+    }
+  },
+  "scenarios": {
+    "1": "actual",
+    "11": "restated",
+    "2": "baseline",
+    "3": "adverse"
+  }
+}

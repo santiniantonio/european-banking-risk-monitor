@@ -1,0 +1,133 @@
+[
+  {
+    "path": "st25/Metadata_TR.xlsx",
+    "sha256": "5f3fab231e4a3d254abfdf246e701f1860e12f6850bec29b771dbd52436e6274",
+    "bytes": 114960,
+    "url": "https://www.eba.europa.eu/assets/st25/full_database/763451/Metadata_TR.xlsx",
+    "released": "2025-08-01",
+    "role": "core"
+  },
+  {
+    "path": "st25/TRA_CRE_IRB.csv",
+    "sha256": "38087207191702dde669df6b1e7b29aa8f082e57d59646467334437f1214c6d0",
+    "bytes": 62215416,
+    "url": "https://www.eba.europa.eu/assets/st25/full_database/763451/TRA_CRE_IRB.csv",
+    "released": "2025-08-01",
+    "role": "totals",
+    "columns": [
+      "Country_code",
+      "LEI_Code",
+      "Bank_name",
+      "Period",
+      "Item",
+      "Scenario",
+      "Portfolio",
+      "IFRS9_Stages",
+      "Exposure",
+      "Country",
+      "Country_rank",
+      "Perf_status",
+      "Amount"
+    ]
+  },
+  {
+    "path": "st25/TRA_CRE_STA.csv",
+    "sha256": "ae94e02a6c6d4290dfde02cbae65e9a60ad1cefde3facf5cffbaf8ccef13cec7",
+    "bytes": 70053968,
+    "url": "https://www.eba.europa.eu/assets/st25/full_database/763451/TRA_CRE_STA.csv",
+    "released": "2025-08-01",
+    "role": "totals",
+    "columns": [
+      "Country_code",
+      "LEI_Code",
+      "Bank_name",
+      "Period",
+      "Item",
+      "Scenario",
+      "Portfolio",
+      "IFRS9_Stages",
+      "Exposure",
+      "Country",
+      "Country_rank",
+      "Perf_status",
+      "Amount"
+    ]
+  },
+  {
+    "path": "st25/TRA_OTH.csv",
+    "sha256": "e7a48b99984d8728b5b24285d9b00aed94b605a7855705f04b41c5b21da5378a",
+    "bytes": 6223488,
+    "url": "https://www.eba.europa.eu/assets/st25/full_database/763451/TRA_OTH.csv",
+    "released": "2025-08-01",
+    "role": "core",
+    "columns": [
+      "Country_code",
+      "LEI_Code",
+      "Bank_name",
+      "Period",
+      "Item",
+      "Scenario",
+      "Fact_char",
+      "Amount"
+    ]
+  },
+  {
+    "path": "te25/tr_cre.csv",
+    "sha256": "a29ca3b808d4f51b6aa2d74ccb3cd39d05f416e10d26e16340cce45842637c99",
+    "bytes": 123180326,
+    "url": "https://www.eba.europa.eu/assets/TE2025/Full_database/883401/tr_cre.csv",
+    "released": "2025-12-04",
+    "role": "core",
+    "columns": [
+      "LEI_Code",
+      "NSA",
+      "Period",
+      "Item",
+      "Label",
+      "Portfolio",
+      "Country",
+      "Country_rank",
+      "Exposure",
+      "Status",
+      "Perf_Status",
+      "NACE_codes",
+      "Amount",
+      "Row",
+      "Column",
+      "Sheet"
+    ]
+  },
+  {
+    "path": "te25/TR_Metadata.xlsx",
+    "sha256": "8110aea2ed614bc86cb5e00058787e8fe2b5e1ce816a5ec1f9346647668eb5df",
+    "bytes": 2782361,
+    "url": "https://www.eba.europa.eu/assets/TE2025/Full_database/883401/TR_Metadata.xlsx",
+    "released": "2025-12-04",
+    "role": "core"
+  },
+  {
+    "path": "te25/tr_oth.csv",
+    "sha256": "1785417e172907b3a49623eb13e2cc6c7af26a02ae982bfe2ba3a70f782e4104",
+    "bytes": 15110064,
+    "url": "https://www.eba.europa.eu/assets/TE2025/Full_database/883401/tr_oth.csv",
+    "released": "2025-12-04",
+    "role": "core",
+    "columns": [
+      "LEI_Code",
+      "NSA",
+      "Period",
+      "Item",
+      "Label",
+      "ASSETS_FV",
+      "ASSETS_Stages",
+      "Exposure",
+      "Financial_instruments",
+      "Amount",
+      "Fin_end_year",
+      "n_quarters",
+      "Row",
+      "Column",
+      "Sheet"
+    ]
+  }
+]
